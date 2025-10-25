@@ -1,0 +1,236 @@
+.footer {
+   width: 1700px;
+   height: 265px;
+   margin: 30px auto;
+
+
+   &_cards {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+   }
+
+   &_card {
+      display: flex;
+      margin: 30px auto;
+   }
+
+   &_logo {
+      width: 100px;
+      height: 94px;
+   }
+
+   &_logo_texts {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      margin-top: 10px;
+   }
+
+   &_logo_text_1 {
+      font-family: 'Inter';
+      font-style: normal;
+      font-weight: 500;
+      font-size: 12px;
+      line-height: 15px;
+      color: #DBA833;
+   }
+
+   &_logo_text_2 {
+      width: 406px;
+      height: 30px;
+      font-family: 'Inter';
+      font-style: normal;
+      font-weight: 500;
+      font-size: 12px;
+      line-height: 15px;
+      color: #DBA833;
+   }
+
+   &_logo_text_3 {
+      font-family: 'Inter';
+      font-style: normal;
+      font-weight: 500;
+      font-size: 12px;
+      line-height: 15px;
+      color: #DBA833;
+   }
+
+   &_logo_text {
+      font-family: 'Inter';
+      font-style: normal;
+      font-weight: 400;
+      font-size: 18px;
+      line-height: 22px;
+      color: #5B5B5B;
+   }
+
+   &_card_1 {
+      width: 175px;
+      height: 86px;
+      border-radius: 10px;
+      border: 2px solid #B6B6B6;
+      margin-top: 30px;
+   }
+
+   &_card_1_icon {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-size: 35px;
+      padding-top: 10px;
+   }
+
+   &_card_1_text {
+      font-family: 'Inter';
+      font-style: normal;
+      font-weight: 600;
+      font-size: 18px;
+      line-height: 22px;
+      color: #B6B6B6;
+      text-align: center;
+   }
+
+   &_line {
+      width: 1700px;
+      height: 0px;
+      border: 1px dashed #979797;
+   }
+
+   &_texts {
+      display: flex;
+      gap: 30px;
+      margin-top: 20px;
+   }
+
+   &_text {
+      font-family: 'Inter';
+      font-style: normal;
+      font-weight: 400;
+      font-size: 16px;
+      line-height: 19px;
+      color: #5B5B5B;
+      margin-left: 100px;
+   }
+
+   &_icons {
+      display: flex;
+      position: relative;
+      top: 20px;
+      left: 660px;
+      gap: 20px;
+   }
+
+   &_icon_text {
+      font-family: 'Inter';
+      font-style: normal;
+      font-weight: 700;
+      font-size: 16px;
+      line-height: 19px;
+      color: #000000;
+   }
+
+   &_icon_img {
+      width: 33px;
+      height: 33px;
+   }
+
+   &_conclusion {
+      display: flex;
+   }
+}
+
+
+@media (max-width:500px) {
+   .footer {
+      width: 90%;
+      height: 520px;
+      margin: auto;
+
+      &_cards {
+         display: flex;
+         flex-direction: column;
+      }
+
+      &_cards_2 {
+         display: flex;
+         gap: 14px;
+      }
+
+      &_logo_text {
+         font-size: 16px;
+      }
+
+      &_card {
+         display: flex;
+      }
+
+      &_logo {
+         width: 100px;
+         height: 94px;
+         margin-left: 35px;
+      }
+
+      &_logo_texts {
+         display: flex;
+         gap: 20px;
+      }
+
+      &_logo_text_1 {
+         width: 250px;
+         height: 24px;
+         font-size: 10px;
+      }
+
+      &_logo_text_2 {
+         width: 255px;
+         height: 24px;
+         font-size: 10px;
+      }
+
+      &_logo_text_3 {
+         width: 221px;
+         height: 12px;
+         font-size: 10px;
+         margin-top: 5px;
+      }
+
+      &_card_1 {
+         width: 340px;
+         height: 100px;
+         margin-top: 0px;
+      }
+
+      &_card_1_icon {
+         color: #5B5B5B;
+      }
+
+      &_line {
+         width: 90%;
+         margin: 20px auto;
+      }
+
+      &_conclusion {
+         display: flex;
+         flex-direction: column;
+      }
+
+      &_texts {
+         display: flex;
+         flex-direction: column;
+         gap: 10px;
+         margin-top: 60px;
+      }
+
+      &_text {
+         font-size: 14px;
+         margin-left: 25px;
+      }
+
+      &_icons {
+         position: relative;
+         top: -100px;
+         left: 30px;
+      }
+   }
+}

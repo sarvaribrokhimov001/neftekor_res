@@ -1,0 +1,129 @@
+.intro {
+    padding: 100px;
+    position: relative;
+
+    &_title {
+        width: 1006px;
+        height: 154px;
+        font-family: 'Inter';
+        font-style: normal;
+        font-weight: 700;
+        font-size: 64px;
+        line-height: 77px;
+        text-align: center;
+        color: #fff;
+        margin: auto;
+        position: absolute;
+        top: 320px;
+        left: 430px;
+    }
+
+    &_title span {
+        color: #DBA833;
+    }
+
+    &_text {
+        font-family: 'Inter';
+        font-style: normal;
+        font-weight: 400;
+        font-size: 24px;
+        line-height: 29px;
+        text-align: center;
+        color: #CECECE;
+        position: absolute;
+        top: 500px;
+        left: 700px;
+    }
+
+    &_btn {
+        width: 288px;
+        height: 54px;
+        background-color: #DBA833;
+        border: none;
+        border-radius: 10px;
+
+        font-family: 'Inter';
+        font-style: normal;
+        font-weight: 700;
+        font-size: 20px;
+        line-height: 24px;
+        text-align: center;
+        color: #FFFFFF;
+        position: absolute;
+        top: 550px;
+        left: 750px;
+    }
+
+    &_btn:hover {
+        background-color: black;
+        color: blue;
+    }
+
+     &_btn:active {
+        background-color: black;
+        color: cyan;
+     }
+
+    &_subtitle {
+        font-family: 'Inter';
+        font-style: normal;
+        font-weight: 700;
+        font-size: 48px;
+        line-height: 58px;
+        // text-align: center;
+        color: #FFFFFF;
+        position: absolute;
+        top: 800px;
+        left: 730px;
+    }
+}
+
+
+@media only screen and (max-width:500px) {
+    .intro {
+        width: 90%;
+        padding: 0;
+        position: relative;
+        display: flex;
+        flex-direction: column;
+        
+
+        &_title {
+          width: 330px;
+          height: 220px;
+          font-size: 36px; 
+          line-height: 44px; 
+          margin: 25px 35px;
+          position: absolute;
+          top: 35px;
+          left: 0;
+        }
+
+        &_text {
+            font-size: 16px;
+            position: absolute;
+            top: 280px;
+            left: 38px;
+        }
+
+        &_btn {
+            width: 230px;
+            height: 50px;
+            position: absolute;
+            top: 320px;
+            left: 78px;
+        }
+
+        &_subtitle {
+            font-size: 32px;
+            position: absolute;
+            top: 440px;
+            left: 60px;
+        }
+    }
+
+    .container {
+        width: 90%;
+        height: 700px;
+    }
+}

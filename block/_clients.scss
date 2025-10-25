@@ -1,0 +1,158 @@
+.clients {
+    width: 1200px;
+    height: 180px;
+    margin: 50px auto;
+    padding: 50px;
+    
+
+    &_title {
+        font-family: 'Inter';
+        font-style: normal;
+        font-weight: 700;
+        font-size: 48px;
+        line-height: 57px;
+        text-align: center;
+        color: #DBA833;
+    }
+
+    &_text {
+        font-family: 'Inter';
+        font-style: normal;
+        font-weight: 400;
+        font-size: 24px;
+        line-height: 29px;
+        text-align: center;
+        color: #5B5B5B;
+        margin-top: 10px;
+    }
+
+    &_images {
+        display: flex;
+        gap: 40px;
+        margin-top: 50px;
+    }
+
+    &_image_1 {
+        width: 148px;
+        height: 48px;
+    }
+
+    &_image_2 {
+        width: 81px;
+        height: 53px;
+    }
+
+    &_image_3 {
+        width: 220px;
+        height: 36px;
+    }
+
+    &_image_4 {
+        width: 119px;
+        height: 69px;
+    }
+
+    &_image_5 {
+        width: 121px;
+        height: 44px;
+    }
+
+    &_text_btn {
+        display: flex;
+        flex-direction: column;
+    }
+
+    &_btn_text {
+        font-family: 'Inter';
+        font-weight: 700;
+        font-size: 22px;
+    }
+
+    &_btn {
+        width: 293px;
+        height: 36px;
+        border-radius: 20px;
+        font-family: 'Inter';
+        font-size: 22px;
+        font-weight: 700;
+        color: white;
+        background-color: #000;
+    }
+
+    &_btn:hover {
+        color: blue;
+    }
+
+    &_btn:active {
+        color: cyan;
+    }
+}
+
+
+@media only screen and (max-width:500px) {
+    .clients {
+        width: 90%;
+        height: auto;
+
+        &_title {
+            font-size: 27px;
+        }
+
+        &_text {
+            width: 278px;
+            height: 38px;
+            font-size: 16px;
+            line-height: 19px;
+            margin: auto;
+        }
+
+        &_images {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+            gap: 40px;
+            margin: 40px auto;
+        }
+
+        &_image_1 {
+            width: 128px;
+            height: 41px;
+        }
+
+        &_image_2 {
+            width: 70px;
+            height: 46px;
+        }
+
+        &_image_3 {
+            width: 191px;
+            height: 31px;
+        }
+
+        &_image_4 {
+            width: 103px;
+            height: 59px;
+        }
+
+        &_image_5 {
+            width: 105px;
+            height: 38px;
+        }
+
+        &_text_btn {
+            margin: auto;
+        }
+
+        &_btn_text {
+            font-size: 20px;
+            margin-left: 16px;
+        }
+
+        &_btn {
+            width: 254px;
+            height: 31px;
+            font-size: 18px;
+        }
+    }
+}
